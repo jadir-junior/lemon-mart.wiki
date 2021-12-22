@@ -1,6 +1,6 @@
 Welcome to the lemon-mart wiki!
 
-> LemonMart follows a router-first approach to designing a SPA app. See the Readme for more details.
+> LemonMart follows a router-first approach to designing a SPA app. See the [Readme](https://github.com/jadir-junior/lemon-mart#readme) for more details.
 
 Bellow are the design artifacts that facilitates the router-first approach.
 
@@ -12,6 +12,6 @@ Bellow are the design artifacts that facilitates the router-first approach.
 * Clerk, adds new items to inventory and can view inventory to take stock.
 * Manager, can access all system functionality, manager system users and lookup receipts.
 
-2. Site Map - link
+2. Site Map - [Site Maps](https://github.com/jadir-junior/lemon-mart/wiki/Site-Maps)
 3. Entities/Major Data Components - [Entity Model](https://github.com/jadir-junior/lemon-mart/wiki/Entity-Model)
-4. Mock Ups - link
+4. Mock Ups - [Mock ups](https://github.com/jadir-junior/lemon-mart/wiki/Mock-ups)
