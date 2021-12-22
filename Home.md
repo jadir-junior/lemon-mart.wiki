@@ -13,5 +13,5 @@ Bellow are the design artifacts that facilitates the router-first approach.
 * Manager, can access all system functionality, manager system users and lookup receipts.
 
 2. Site Map - link
-3. Entities/Major Data Components - link
+3. Entities/Major Data Components - [Entity Model](https://github.com/jadir-junior/lemon-mart/wiki/Entity-Model)
 4. Mock Ups - link
